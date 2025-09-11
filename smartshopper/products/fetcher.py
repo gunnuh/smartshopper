@@ -3,7 +3,7 @@ import asyncio
 import re
 from django.core.cache import cache
 
-SERP_API_KEY = "12c621414fada7a096b245d79012d990d54b958efaec7fbdf1a5e276f9c6c9c0"
+SERP_API_KEY = "YOUR_API_KEY"  #ENTER YOUR API KEY HERE TO USE THIS API AND THEN YOU ARE GOOD TO GO
 
 weight_pattern = re.compile(
     r"(\d+(\.\d+)?\s?(oz|g|kg|lb|ml|l))",
